@@ -261,7 +261,7 @@ local one,D,F,Gens,I,L,M,P,SpecialGroup,U,_,a,b,delta,gens,h,i,m,n,q,u,w,x,y;
   if SpecialGroup=fail then
     SpecialGroup:=false;
   fi;
-  n:=DegreeOfMatrixGroup(G);
+  n:=DimensionOfMatrixGroup(G);
   Assert(1,IsOddInt(n) and n > 1);
   F:=DefaultFieldOfMatrixGroup(G);
   q:=Size(F);
@@ -338,7 +338,7 @@ local
   if SpecialGroup=fail then
     SpecialGroup:=false;
   fi;
-  n:=DegreeOfMatrixGroup(G);
+  n:=DimensionOfMatrixGroup(G);
   F:=DefaultFieldOfMatrixGroup(G);
   one:=One(F);
   q:=Size(F);
@@ -544,7 +544,7 @@ local
   if SpecialGroup=fail then
     SpecialGroup:=false;
   fi;
-  n:=DegreeOfMatrixGroup(G);
+  n:=DimensionOfMatrixGroup(G);
   F:=DefaultFieldOfMatrixGroup(G);
   one:=One(F);
   q:=Size(F);
