@@ -8,12 +8,12 @@ Subtitle := "Classical Group Presentations",
 
 ##  See '?Extending: Version Numbers' in GAP help for an explanation
 ##  of valid version numbers.
-Version := "1.22",
+Version := "1.24",
 
 License := "GPL-2.0 OR GPL-3.0", # SPDX ID, see https://spdx.org
 
 ##  Release date of the current version in dd/mm/yyyy format.
-Date := "06/05/2022",
+Date := "2026-08-01",
 
 ##  URL of the archive(s) of the current package release, but *without*
 ##  the format extension(s), like '.zoo', which are given next.
@@ -26,14 +26,14 @@ ArchiveURL := Concatenation(
 ##  All provided formats as list of file extensions, separated by white
 ##  space or commas.
 ##      .tar.gz    the UNIX standard
-##  
+##
 ArchiveFormats := ".tar.gz", # the others are generated automatically
 
 
-##  Information about authors and maintainers. Specify for each person a 
+##  Information about authors and maintainers. Specify for each person a
 ##  record with the following information:
-##  
-##  
+##
+##
 Persons := [
   rec(
     LastName := "Hulpke",
@@ -85,13 +85,13 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := false,
   ),
-  
+
 ],
-  
+
 
 ##  Status information. Currently the following cases are recognized:
 ##    "accepted"      for successfully refereed packages
-##    "deposited"     for packages for which the GAP developers agreed 
+##    "deposited"     for packages for which the GAP developers agreed
 ##                    to distribute them with the core GAP system
 ##    "other"         for all other packages
 ##
@@ -103,52 +103,52 @@ Status := "deposited",
 ##     - A README file, containing a short abstract about the package
 ##       content and installation instructions.
 ##     - The file you are currently reading or editing!
-##  You must specify URLs for these two files, these allow to automate 
+##  You must specify URLs for these two files, these allow to automate
 ##  the updating of package information on the GAP Website, and inclusion
 ##  and updating of the package in the GAP distribution.
-##  
+##
 README_URL := "http://www.math.colostate.edu/~hulpke/classicpres/README.md",
 PackageInfoURL := "http://www.math.colostate.edu/~hulpke/classicpres/PackageInfo.g",
 
-SourceRepository := rec( 
-  Type := "git", 
+SourceRepository := rec(
+  Type := "git",
   URL := "https://github.com/hulpke/magmapresentations/"
 ),
 IssueTrackerURL := Concatenation( ~.SourceRepository.URL, "/issues" ),
 
-##  Here you  must provide a short abstract explaining the package content 
-##  in HTML format (used on the package overview Web page) and an URL 
+##  Here you  must provide a short abstract explaining the package content
+##  in HTML format (used on the package overview Web page) and an URL
 ##  for a Webpage with more detailed information about the package
 ##  (not more than a few lines, less is ok):
 ##  Please, use '<span class="pkgname">GAP</span>' and
 ##  '<span class="pkgname">MyPKG</span>' for specifing package names.
-##  
+##
 AbstractHTML := "The <span class=\"pkgname\">classicpres</span> package \
 provides presentations for classical groups, translated from the \
 corresponding Magma code.",
 
 PackageWWWHome := "http://www.math.colostate.edu/~hulpke/classicpres",
-                  
+
 ##  On the GAP Website there is an online version of all manuals in the
 ##  GAP distribution. To handle the documentation of a package it is
 ##  necessary to have:
-##     - an archive containing the package documentation (in at least one 
+##     - an archive containing the package documentation (in at least one
 ##       of HTML or PDF-format, preferably both formats)
 ##     - the start file of the HTML documentation (if provided), *relative to
 ##       package root*
 ##     - the PDF-file (if provided) *relative to the package root*
-##  For links to other package manuals or the GAP manuals one can assume 
-##  relative paths as in a standard GAP installation. 
-##  Also, provide the information which is currently given in your packages 
+##  For links to other package manuals or the GAP manuals one can assume
+##  relative paths as in a standard GAP installation.
+##  Also, provide the information which is currently given in your packages
 ##  init.g file in the command DeclarePackage(Auto)Documentation
 ##  (for future simplification of the package loading mechanism).
-##  
+##
 ##  Please, don't include unnecessary files (.log, .aux, .dvi, .ps, ...) in
 ##  the provided documentation archive.
-##  
+##
 # in case of several help books give a list of such records here:
 PackageDoc := rec(
-  # use same as in GAP            
+  # use same as in GAP
   BookName := "classicpres",
   ArchiveURLSubset := [ "doc", "htm" ],
   PDFFile := "doc/manual.pdf",
@@ -195,7 +195,7 @@ TestFile := "tst/testall.g",
 BannerString := Concatenation("Classical Group Presentations, v.",
   ~.Version,"\n"),
 
-##  *Optional*: Here you can list some keyword related to the topic 
+##  *Optional*: Here you can list some keyword related to the topic
 ##  of the package.
 # Keywords := ["Smith normal form", "p-adic", "rational matrix inversion"]
 Keywords := ["classical group","presentation"]
